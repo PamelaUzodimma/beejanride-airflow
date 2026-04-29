@@ -10,3 +10,7 @@ service_account*.json
 .venv/
 __pycache__/
 .DS_Store
+airflow/gcp-key.json
+profiles.yml
+airflow/logs/
+airflow/.env
